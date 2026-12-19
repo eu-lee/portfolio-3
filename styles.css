@@ -7,7 +7,7 @@ body {
 
 }
 
-header h1 {
+header h1, article h1 {
   font-size: clamp(24px, 6vw, 32px);
   font-weight: 400;
   letter-spacing: -0.03em;
@@ -20,4 +20,13 @@ header img {
   aspect-ratio: 8 / 3;
   object-fit: cover;
   border: 1px solid #808080;
+}
+
+nav {
+  margin-bottom: 24px;
+}
+
+article .katex-display {
+  overflow-x: auto;
+  padding: 4px 0;
 }

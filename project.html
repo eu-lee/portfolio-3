@@ -1,0 +1,9 @@
+<!DOCTYPE html>
+<html lang="en">
+<title>Project | Eugene Lee</title>
+<a href="./">← Home</a>
+<script>
+  const name = new URLSearchParams(location.search).get("name");
+  location.replace(name ? "./project/#" + encodeURIComponent(name) : "./");
+</script>
+</html>
