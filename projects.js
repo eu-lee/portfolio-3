@@ -17,6 +17,7 @@ async function loadProject() {
 
   marked.use(markedKatex({ throwOnError: false }));
   article.innerHTML = marked.parse(await response.text());
+  window.hljs?.highlightAll();
   const title = article.querySelector("h1");
   if (title){
     document.title = `${title.textContent} | Eugene Lee`;

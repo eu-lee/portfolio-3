@@ -33,6 +33,16 @@ nav {
   margin-bottom: 24px;
 }
 
+article pre code,
+article pre code.hljs {
+  display: block;
+  overflow-x: auto;
+  padding: 1em;
+  background: #f6f8fa;
+  border-radius: 6px;
+  line-height: 1.5;
+}
+
 article .katex-display {
   overflow-x: auto;
   padding: 4px 0;
